@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.ksr86.compounding_results.v1",
+ "delta": {
+  "HUMAN": -0.2375,
+  "NO_SYNTH": -0.26041666666666663,
+  "RANDOM_SYNTH": -0.22499999999999998,
+  "SYNTH": -0.22708333333333336
+ },
+ "verdict": "NULL"
+}

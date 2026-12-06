@@ -1,0 +1,189 @@
+{
+ "schema": "cain42.ksr86.diagnostic_results.v1",
+ "question": "does scaling the synthesized decomposition operator (fuller basis, staged pair search, 20 candidate pairs) close the gap between repairing 13% of the hard failure class and moving task-level capability, and does it beat a hand-written rule at equal cost?",
+ "success_bar": {
+  "P1_beat_human": "SYNTH > HUMAN on held-out success, diff >= 0.05, Holm p < 0.05",
+  "P2_vs_no_synth": "SYNTH > NO_SYNTH on held-out success at the same bar",
+  "P3_zero_class": "SYNTH repairs >= 50% of no_consistent_decomposition failures",
+  "secondary_cost": "units per repaired failure, reported for every arm; not used to pass or fail any claim"
+ },
+ "summary": {
+  "HUMAN": {
+   "held": 0.5041666666666667,
+   "late": 0.3875,
+   "early": 0.625,
+   "zero_rate": 0.16599261849261848,
+   "zero_solved": 1.7,
+   "zero_attempts": 10.6,
+   "units": 2358892099.9,
+   "repairs": 33.6,
+   "transfer_far": 0.66875
+  },
+  "NO_SYNTH": {
+   "held": 0.475,
+   "late": 0.3458333333333333,
+   "early": 0.60625,
+   "zero_rate": 0.0,
+   "zero_solved": 0.0,
+   "zero_attempts": 11.8,
+   "units": 1281108472.1,
+   "repairs": 35.2,
+   "transfer_far": 0.66875
+  },
+  "RANDOM_SYNTH": {
+   "held": 0.485,
+   "late": 0.3729166666666667,
+   "early": 0.5979166666666667,
+   "zero_rate": 0.05262626262626263,
+   "zero_solved": 0.6,
+   "zero_attempts": 10.3,
+   "units": 1406283906.9,
+   "repairs": 34.0,
+   "transfer_far": 0.66875
+  },
+  "SYNTH": {
+   "held": 0.49916666666666665,
+   "late": 0.38958333333333334,
+   "early": 0.6166666666666667,
+   "zero_rate": 0.173510101010101,
+   "zero_solved": 1.7,
+   "zero_attempts": 10.3,
+   "units": 2057752453.0,
+   "repairs": 33.4,
+   "transfer_far": 0.66875
+  }
+ },
+ "contrasts": [
+  {
+   "name": "P1_beat_human",
+   "a": "SYNTH",
+   "b": "HUMAN",
+   "metric": "held",
+   "n": 10,
+   "mean_a": 0.49916666666666665,
+   "mean_b": 0.5041666666666667,
+   "diff": -0.0050000000000000044,
+   "ci": [
+    -0.011408213064400978,
+    0.001408213064400969
+   ],
+   "p": 0.11137324638262784,
+   "t": -1.7650452162436554,
+   "p_holm": 0.11137324638262784
+  },
+  {
+   "name": "P2_vs_no_synth",
+   "a": "SYNTH",
+   "b": "NO_SYNTH",
+   "metric": "held",
+   "n": 10,
+   "mean_a": 0.49916666666666665,
+   "mean_b": 0.475,
+   "diff": 0.024166666666666652,
+   "ci": [
+    0.003052825783274017,
+    0.04528050755005929
+   ],
+   "p": 0.029249921162363985,
+   "t": 2.589239845221957,
+   "p_holm": 0.05849984232472797
+  },
+  {
+   "name": "P3_zero_class_vs_no_synth",
+   "a": "SYNTH",
+   "b": "NO_SYNTH",
+   "metric": "zero_rate",
+   "n": 10,
+   "mean_a": 0.173510101010101,
+   "mean_b": 0.0,
+   "diff": 0.173510101010101,
+   "ci": [
+    0.09633304201247117,
+    0.25068716000773084
+   ],
+   "p": 0.0006576532904738568,
+   "t": 5.0858004038466165,
+   "p_holm": null
+  },
+  {
+   "name": "P4_zero_class_vs_human",
+   "a": "SYNTH",
+   "b": "HUMAN",
+   "metric": "zero_rate",
+   "n": 10,
+   "mean_a": 0.173510101010101,
+   "mean_b": 0.16599261849261848,
+   "diff": 0.007517482517482516,
+   "ci": [
+    -0.015255094364173003,
+    0.030290059399138036
+   ],
+   "p": 0.47426180151896247,
+   "t": 0.7467633993073635,
+   "p_holm": null
+  },
+  {
+   "name": "P5_vs_random_held",
+   "a": "SYNTH",
+   "b": "RANDOM_SYNTH",
+   "metric": "held",
+   "n": 10,
+   "mean_a": 0.49916666666666665,
+   "mean_b": 0.485,
+   "diff": 0.014166666666666656,
+   "ci": [
+    0.0006748405276140734,
+    0.027658492805719238
+   ],
+   "p": 0.04154604923393683,
+   "t": 2.375306807446375,
+   "p_holm": null
+  },
+  {
+   "name": "P6_vs_random_zero",
+   "a": "SYNTH",
+   "b": "RANDOM_SYNTH",
+   "metric": "zero_rate",
+   "n": 10,
+   "mean_a": 0.173510101010101,
+   "mean_b": 0.05262626262626263,
+   "diff": 0.12088383838383839,
+   "ci": [
+    0.032678248925086154,
+    0.2090894278425906
+   ],
+   "p": 0.012717589360281159,
+   "t": 3.10023709999034,
+   "p_holm": null
+  }
+ ],
+ "zero_class": {
+  "HUMAN": {
+   "solved": 1.7,
+   "attempts": 10.6,
+   "rate": 0.16599261849261848
+  },
+  "NO_SYNTH": {
+   "solved": 0.0,
+   "attempts": 11.8,
+   "rate": 0.0
+  },
+  "RANDOM_SYNTH": {
+   "solved": 0.6,
+   "attempts": 10.3,
+   "rate": 0.05262626262626263
+  },
+  "SYNTH": {
+   "solved": 1.7,
+   "attempts": 10.3,
+   "rate": 0.173510101010101
+  }
+ },
+ "verdict": {
+  "R1_repair_50pct": false,
+  "R2_capability": false,
+  "R3_beat_human": false,
+  "observed_repair_rate": 0.173510101010101,
+  "ksr85_repair_rate": 0.133
+ }
+}

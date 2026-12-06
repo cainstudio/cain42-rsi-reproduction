@@ -1,0 +1,75 @@
+{
+ "alpha": 0.05,
+ "amended_at": "2026-12-06T14:41:54.636745+00:00",
+ "amendment_reason": "owner directive: beat the human-designed baseline at ALL cost. Compute is no longer a gate; it is reported. The primary contrast is now capability vs HUMAN.",
+ "api_budget": {
+  "authorized_usd": 5.0,
+  "planned_calls": 0
+ },
+ "design": {
+  "arms": [
+   "NO_SYNTH",
+   "SYNTH",
+   "HUMAN",
+   "RANDOM_SYNTH"
+  ],
+  "changes_vs_ksr85": {
+   "diagnosis": "staged screen (no loss of exactness)",
+   "pair_search": "8 -> 20",
+   "sample_terms": "12 -> 24"
+  },
+  "compute_policy": "unconstrained within the run; every op is counted and reported",
+  "generations": 5,
+  "heldout_tasks_per_domain_gen": 8,
+  "obs_test": 0.35,
+  "obs_train": 0.5,
+  "salt": "ksr86-scale",
+  "same_tasks_across_arms": true,
+  "seeds": [
+   9500,
+   9501,
+   9502,
+   9503,
+   9504,
+   9505,
+   9506,
+   9507,
+   9508,
+   9509
+  ],
+  "train_tasks_per_domain_gen": 4,
+  "transfer_domains": [
+   "Z7",
+   "LAT7",
+   "S3"
+  ],
+  "transfer_generations": 2
+ },
+ "engine_sha256": {
+  "cain/ksr82/algebra.py": "918e83b44fcabeb1aafa08a56a9a2fb5e1ce30f210138c9ac010031077004001",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2",
+  "cain/ksr85/synthesis.py": "e919f786dab4870b62daf407be92b20003f0d52cbec1585e7fdb7c186e74d652",
+  "scripts/evolution_ksr86_run.py": "6b3f7a8ae61a0d1e3dd127ee29f971152dedda874949d449fdf6892151c48606"
+ },
+ "family": "Holm over P1,P2; P3 is a bar rule",
+ "frozen_at": "2026-12-06T14:40:37.908123+00:00",
+ "frozen_before_run": true,
+ "hypotheses": {
+  "P1": "SYNTH beats the hand-written HUMAN rule on held-out capability at any compute",
+  "P2": "SYNTH beats no-synthesis",
+  "P3": "SYNTH repairs at least half of the hard class",
+  "cost": "reported, never traded against capability"
+ },
+ "mechanism": "expanded basis with 24 sampled depth-1 terms composed with every available binary operator and projection (both orders), staged consistency screen then full check, top-20 pairs, retained term library",
+ "research_question": "does scaling the synthesized decomposition operator (fuller basis, staged pair search, 20 candidate pairs) close the gap between repairing 13% of the hard failure class and moving task-level capability, and does it beat a hand-written rule at equal cost?",
+ "schema": "cain42.ksr86.preregistration.v2",
+ "sesoi": 0.05,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "stopping_rule": "10 seeds x 4 arms; no seed or arm dropped after freeze",
+ "success_bar": {
+  "P1_beat_human": "SYNTH > HUMAN on held-out success, diff >= 0.05, Holm p < 0.05",
+  "P2_vs_no_synth": "SYNTH > NO_SYNTH on held-out success at the same bar",
+  "P3_zero_class": "SYNTH repairs >= 50% of no_consistent_decomposition failures",
+  "secondary_cost": "units per repaired failure, reported for every arm; not used to pass or fail any claim"
+ }
+}

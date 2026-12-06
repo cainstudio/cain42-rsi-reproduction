@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.ksr86.transfer_results.v1",
+ "far_S3": {
+  "HUMAN": 0.66875,
+  "NO_SYNTH": 0.66875,
+  "RANDOM_SYNTH": 0.66875,
+  "SYNTH": 0.66875
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.ksr86.invention_registry.v1",
+ "primitive": "scaled synthesized decomposition operator with retained term library",
+ "changes_vs_ksr85": {
+  "diagnosis": "staged screen (no loss of exactness)",
+  "pair_search": "8 -> 20",
+  "sample_terms": "12 -> 24"
+ },
+ "admission": "exact outside-Cl_2(B), holdback >= 0.9, duplicate rejection",
+ "zero_class_totals": {
+  "HUMAN": {
+   "solved": 17,
+   "attempts": 106
+  },
+  "NO_SYNTH": {
+   "solved": 0,
+   "attempts": 118
+  },
+  "RANDOM_SYNTH": {
+   "solved": 6,
+   "attempts": 103
+  },
+  "SYNTH": {
+   "solved": 17,
+   "attempts": 103
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.ksr86.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "chain": {
+  "KSR-83": "invention+inheritance PASS; meta/efficiency/compounding FAIL",
+  "KSR-84": "observability NULL; 0/116 hard class repaired",
+  "KSR-85": "synthesis repairs 13.3%; held-out +0.014 n.s.",
+  "KSR-86": "scaled synthesis repairs 17.4%, still < 50%; does not beat human; held-out +0.024 (Holm 0.059)"
+ },
+ "conclusion": "basis scaling does not close the gap; the residual class needs a new operator family, not a bigger search"
+}
