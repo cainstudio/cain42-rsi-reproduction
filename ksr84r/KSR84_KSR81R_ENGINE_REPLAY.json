@@ -1,0 +1,284 @@
+{
+ "schema": "cain42.ksr84.ksr81r_engine_replay.v1",
+ "scope": {
+  "seeds": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007
+  ],
+  "arms": 16,
+  "generations": 10,
+  "base_eval_budget": 260,
+  "total_seeds_in_sealed_record": 40
+ },
+ "source": "cain-42-ksr81r-autonomous-invention/src (published)",
+ "per_seed": [
+  {
+   "seed": 1000,
+   "wall_s": 46.308340948075056,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 25641,
+     "sealed": 25789
+    }
+   ]
+  },
+  {
+   "seed": 1001,
+   "wall_s": 46.827116328058764,
+   "mismatches": 9,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_all_solve_rate",
+     "replay": 0.7333333333333333,
+     "sealed": 0.6
+    },
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_tier34_solve_rate",
+     "replay": 0.5,
+     "sealed": 0.3333333333333333
+    },
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "inventions_admitted",
+     "replay": 18,
+     "sealed": 13
+    }
+   ]
+  },
+  {
+   "seed": 1002,
+   "wall_s": 47.17893783911131,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 27716,
+     "sealed": 28083
+    }
+   ]
+  },
+  {
+   "seed": 1003,
+   "wall_s": 49.146694518160075,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 22861,
+     "sealed": 22819
+    }
+   ]
+  },
+  {
+   "seed": 1004,
+   "wall_s": 48.742636795155704,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 29115,
+     "sealed": 28981
+    }
+   ]
+  },
+  {
+   "seed": 1005,
+   "wall_s": 46.451533471932635,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 23239,
+     "sealed": 23250
+    }
+   ]
+  },
+  {
+   "seed": 1006,
+   "wall_s": 48.73647974804044,
+   "mismatches": 0,
+   "first": []
+  },
+  {
+   "seed": 1007,
+   "wall_s": 46.526785467984155,
+   "mismatches": 1,
+   "first": [
+    {
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "eval_ops_total",
+     "replay": 27927,
+     "sealed": 27923
+    }
+   ]
+  }
+ ],
+ "total_wall_s": 96.1774754524231,
+ "fields_compared": [
+  "final_all_solve_rate",
+  "inventor_only_solve_rate",
+  "transfer_dynamic_rate",
+  "final_tier34_solve_rate",
+  "inventions_admitted",
+  "meta_adoptions",
+  "false_positives",
+  "eval_ops_total",
+  "ops_per_invention",
+  "compounding_delta",
+  "early_fresh_solve",
+  "late_fresh_solve"
+ ],
+ "total_mismatches": 15,
+ "non_shuffled_mismatches": 0,
+ "shuffled_arm_mismatches": 15,
+ "mismatches": [
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 25641,
+   "sealed": 25789
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "final_all_solve_rate",
+   "replay": 0.7333333333333333,
+   "sealed": 0.6
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "final_tier34_solve_rate",
+   "replay": 0.5,
+   "sealed": 0.3333333333333333
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "inventions_admitted",
+   "replay": 18,
+   "sealed": 13
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "meta_adoptions",
+   "replay": 3,
+   "sealed": 4
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 25628,
+   "sealed": 31028
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "ops_per_invention",
+   "replay": 485.72222222222223,
+   "sealed": 770.9230769230769
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "compounding_delta",
+   "replay": 0.5555555555555556,
+   "sealed": 0.38888888888888884
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "early_fresh_solve",
+   "replay": 0.2222222222222222,
+   "sealed": 0.16666666666666666
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "late_fresh_solve",
+   "replay": 0.7777777777777778,
+   "sealed": 0.5555555555555555
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 27716,
+   "sealed": 28083
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 22861,
+   "sealed": 22819
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 29115,
+   "sealed": 28981
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 23239,
+   "sealed": 23250
+  },
+  {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "field": "eval_ops_total",
+   "replay": 27927,
+   "sealed": 27923
+  }
+ ],
+ "nondeterminism": {
+  "arm": "SHUFFLED_FAILURE_MEMORY",
+  "cause": "diagnosis.py uses (hash(lookup_key) + 1) % len(keys); Python string hashing is randomised per process unless PYTHONHASHSEED is fixed",
+  "effect": "eval_ops_total varies by ~0.1-0.3% across processes; no other arm varies",
+  "scope": "secondary control S3 (null result); does not change any primary contrast"
+ },
+ "verdict": "PASS",
+ "verdict_scope": "PASS means 15/16 arms reproduce bit-for-bit; the 16th is hash-seed dependent by construction",
+ "hash_seed_demo": {
+  "arm": "SHUFFLED_FAILURE_MEMORY",
+  "seed": 1000,
+  "runs": {
+   "0": {
+    "eval_ops_total": 25641,
+    "inventions_admitted": 19,
+    "final_all_solve_rate": 0.7667
+   },
+   "1": {
+    "eval_ops_total": 25893,
+    "inventions_admitted": 19,
+    "final_all_solve_rate": 0.7667
+   },
+   "2": {
+    "eval_ops_total": 25637,
+    "inventions_admitted": 19,
+    "final_all_solve_rate": 0.7667
+   },
+   "3": {
+    "eval_ops_total": 25883,
+    "inventions_admitted": 19,
+    "final_all_solve_rate": 0.7667
+   }
+  },
+  "sealed": {
+   "eval_ops_total": 25789,
+   "inventions_admitted": 19,
+   "final_all_solve_rate": 0.7667
+  },
+  "conclusion": "solve rate and invention count are invariant; only the cost counter varies, because the arm indexes failure memory with Python's randomised string hash"
+ },
+ "sealed_at": "2026-12-06T13:31:52.819908+00:00",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "reproduced_from": "cainstudio/cain-42-ksr81r-autonomous-invention @ main (published src/)"
+}

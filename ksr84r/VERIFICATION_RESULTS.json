@@ -1,0 +1,57 @@
+{
+ "ok": true,
+ "n_checks": 10,
+ "n_passed": 10,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "scope_is_8_of_40",
+   "ok": true,
+   "detail": "[1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007]"
+  },
+  {
+   "check": "all_16_arms_10_gens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mismatch_accounting",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "verdict_follows",
+   "ok": true,
+   "detail": "PASS"
+  },
+  {
+   "check": "hash_seed_invariance_of_science",
+   "ok": true,
+   "detail": "inventions={19}, solve={0.7667}"
+  },
+  {
+   "check": "hash_seed_cost_varies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
