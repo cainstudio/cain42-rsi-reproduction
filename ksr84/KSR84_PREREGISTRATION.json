@@ -1,0 +1,70 @@
+{
+ "alpha": 0.05,
+ "api_budget": {
+  "authorized_usd": 5.0,
+  "planned_calls": 0
+ },
+ "design": {
+  "action_space": "4 completion classes x {no probe, coverage probes} = 8 repair actions",
+  "arms": [
+   "NO_REPAIR",
+   "COARSE",
+   "RICH",
+   "SHUFFLED",
+   "RANDOM"
+  ],
+  "generations": 5,
+  "heldout_tasks_per_domain_gen": 8,
+  "obs_test": 0.35,
+  "obs_train": 0.5,
+  "oracle": "ORACLE on 4 seeds (9200-9203), upper bound only, never compared as a competing claim",
+  "salt": "ksr84-diagnostic",
+  "seeds": [
+   9200,
+   9201,
+   9202,
+   9203,
+   9204,
+   9205,
+   9206,
+   9207,
+   9208,
+   9209,
+   9210,
+   9211
+  ],
+  "train_tasks_per_domain_gen": 4,
+  "transfer_domains": [
+   "Z7",
+   "LAT7",
+   "S3"
+  ],
+  "transfer_generations": 2
+ },
+ "engine_sha256": {
+  "cain/ksr82/algebra.py": "918e83b44fcabeb1aafa08a56a9a2fb5e1ce30f210138c9ac010031077004001",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2",
+  "cain/ksr82/run.py": "a25f63fadad85489451cc928f0a992422e801549585b952e7ddf7d6829a7cd60",
+  "cain/ksr84/diagnostic.py": "44d57c432f240f86e7d3702c504442eeb7897eebac22625a7c82241129eaf2f8",
+  "scripts/evolution_ksr84_run.py": "b67a551554f215792665440d9a6494a4e34faf0dc81e4660c101a30569ba6811"
+ },
+ "family": "Holm over D1-D5, paired by seed",
+ "frozen_at": "2026-12-06T13:03:02.190926+00:00",
+ "frozen_before_run": true,
+ "hypotheses": {
+  "D1": "RICH > NO_REPAIR on held-out success",
+  "D2": "RICH > RANDOM repair on held-out success",
+  "D3": "RICH > SHUFFLED diagnostic evidence on held-out success",
+  "D4": "RICH > COARSE on held-out success (the observability claim)",
+  "D5": "RICH > COARSE on repair success rate (the mechanism claim)"
+ },
+ "ksr81r_reproduction": {
+  "recomputed": "artifacts/ksr84/KSR84_KSR81R_RECOMPUTE.json",
+  "result": "14/14 primary contrasts reproduce exactly from raw seeds; human baseline beats FULL on score and cost"
+ },
+ "research_question": "does a richer failure-observation layer, which identifies the failure reason and the domain's algebraic fingerprint, produce better repair decisions than the coarse signature that failed in KSR-83?",
+ "schema": "cain42.ksr84.preregistration.v1",
+ "sesoi": 0.05,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "stopping_rule": "all 12 seeds x 5 arms; ORACLE 4 seeds; no seed or arm dropped after freeze"
+}

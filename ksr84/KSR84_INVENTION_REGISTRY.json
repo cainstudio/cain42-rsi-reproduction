@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.ksr84.invention_registry.v1",
+ "note": "KSR-83 certified out-of-closure invention; KSR-84 measures repair, not new primitive families",
+ "ksr83_certified": {
+  "seeds_with_invention": "16/16",
+  "full_arm_admitted": 284,
+  "certificate": "exact outside-Cl_2(B) membership"
+ },
+ "ksr84_admissions": {
+  "COARSE": 527,
+  "NO_REPAIR": 0,
+  "ORACLE": 186,
+  "RANDOM": 525,
+  "RICH": 528,
+  "SHUFFLED": 530
+ }
+}

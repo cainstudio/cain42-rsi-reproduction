@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.ksr84.meta_improvement.v1",
+ "ksr83_headroom": {
+  "8_proc": -0.0031,
+  "16_proc": 0.0069,
+  "threshold": 0.1,
+  "verdict": "INVALID_NO_HEADROOM"
+ },
+ "ksr81r_recomputed": {
+  "primary_reproduced": "14/14 exactly from raw",
+  "full_all": 0.726,
+  "human_meta_all": 0.767,
+  "human_minus_full": -0.04083333333333335,
+  "human_p": 0.0014397052499966236,
+  "eval_ops_full": 26714.6,
+  "eval_ops_human": 6560.075,
+  "eval_ops_p": 4.583576632519767e-34
+ },
+ "verdict": "FAIL: the evolving policy does not beat the strongest fixed/human alternative on either substrate",
+ "note": "KSR-81R's 14/14 is preserved as recorded; it supports 'better than weak controls', not 'recursive meta-improvement'."
+}

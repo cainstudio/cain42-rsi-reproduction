@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.ksr84.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-06T13:14:44.308159+00:00",
+ "repositories_inspected": {
+  "cainstudio/Cain-42": "ksr83-live-portal branch; artifacts/ksr83; portal",
+  "cainstudio/cain42-rsi-evidence": "KSR-83 bundle added 2026-12-06",
+  "cainstudio/cain42-ksr83": "sealed KSR-83 record",
+  "cainstudio/cain42-rsi-portal": "live portal (GitHub Pages)",
+  "cainstudio/cain42-rsi-lineage": "KSR-70..83 timeline",
+  "cainstudio/cain42-rsi-claims": "12-claim registry",
+  "cainstudio/cain42-rsi-reproduction": "record verifier kit",
+  "cainstudio/cain-42-ksr81r-autonomous-invention": "source + 40 seeds x 16 arms + evidence",
+  "cainstudio/cain-42-ksr81r-blinded-novelty-review": "blinded package (not yet judged)",
+  "cainstudio/cain-42-rsi-scientist-toolbox": "toolbox",
+  "newer": [
+   "cain-42-superorganism-live",
+   "cain-42-agi-rsi-portal",
+   "cain-42-ksr-lineage-71-to-81r",
+   "cain-42-ksr80-forensic-reconstruction",
+   "cain-42-ksr81-omega-000002015",
+   "cain-42-rsi-governed-memory-docket"
+  ]
+ },
+ "questions": {
+  "q1_why_discrepancy": "KSR-81R's 14/14 holds against the controls it chose, but the strongest control it ran - a hand-written policy - beats it (0.767 vs 0.726, p=0.0014) and uses 4.1x less compute (6,560 vs 26,715 eval_ops, p=4.6e-34). KSR-83's no-headroom result is the same fact in a different substrate: the learned meta-policy carries no advantage over the best fixed rule.",
+  "q2_comparable": "No. KSR-81R: micro-IR ASTs, 27 base ops, program synthesis, dynamic 4th domain. KSR-83: finite algebras with exactly enumerated clones, table completion. They share a question, not a substrate, and must not be averaged.",
+  "q3_ksr81r_reproduces": "Record-level yes: all 14 primary contrasts recompute exactly from the 40 raw seed files and its offline verifier passes 15/15. Engine-level re-execution was not run today (scope: record only).",
+  "q4_independently_recomputable": "Yes from raw seed files; done in KSR84_KSR81R_RECOMPUTE.json.",
+  "q5_portals_match_canonical": "Portal reads artifacts/ksr83/portal-data/evidence.json, generated from the sealed bundle; the KSR-84 feed is generated from artifacts/ksr84. Both are checked against their manifests.",
+  "q6_stale_or_contradictory": "KSR-81R's headline '14/14' is accurate but its secondary table contradicts the headline claim of meta-improvement: the human policy wins. This audit marks the meta claim unsupported, not the statistics wrong.",
+  "q7_causal_evidence": "Object-level: KSR-83 FULL vs no-inheritance +0.398 (p=3.2e-8). Diagnostic: KSR-84 repair vs no repair is null on held-out (+0.012, p=0.62). Meta: no headroom in two spaces; human baseline wins in KSR-81R.",
+  "q8_unsupported": [
+   "second-order meta-improvement",
+   "generative invention outside a parametric family",
+   "cross-domain generalisation",
+   "generational compounding",
+   "external novelty"
+  ]
+ },
+ "largest_bottleneck": "The repair action space, not the observation. RICH repairs inside-closure and duplicate failures (0.88, 0.97) but never repairs 'no_consistent_decomposition' (0/116), and the ORACLE upper bound (domain known) is 0.496 - no better than chance-level arms. Richer observation cannot help when no available action can express the repair."
+}

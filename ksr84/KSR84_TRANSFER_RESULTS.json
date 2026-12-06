@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.ksr84.transfer_results.v1",
+ "near": {
+  "COARSE": 0.671875,
+  "NO_REPAIR": 0.671875,
+  "ORACLE": 0.6875,
+  "RANDOM": 0.671875,
+  "RICH": 0.671875,
+  "SHUFFLED": 0.671875
+ },
+ "note": "S3 far transfer after 2 generations with an empty object library",
+ "by_domain": {
+  "COARSE": {
+   "Z7": 0.4479166666666667,
+   "LAT7": 0.6875,
+   "S3": 0.671875
+  },
+  "NO_REPAIR": {
+   "Z7": 0.4479166666666667,
+   "LAT7": 0.6875,
+   "S3": 0.671875
+  },
+  "ORACLE": {
+   "Z7": 0.5,
+   "LAT7": 0.53125,
+   "S3": 0.6875
+  },
+  "RANDOM": {
+   "Z7": 0.4479166666666667,
+   "LAT7": 0.6875,
+   "S3": 0.671875
+  },
+  "RICH": {
+   "Z7": 0.4479166666666667,
+   "LAT7": 0.6875,
+   "S3": 0.671875
+  },
+  "SHUFFLED": {
+   "Z7": 0.4479166666666667,
+   "LAT7": 0.6875,
+   "S3": 0.671875
+  }
+ }
+}

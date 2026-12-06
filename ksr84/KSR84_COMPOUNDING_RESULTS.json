@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.ksr84.compounding_results.v1",
+ "definition": "late - early within arm, paired by seed, against no-repair and reset-like controls",
+ "per_arm": {
+  "COARSE": {
+   "delta": -0.2916666666666667
+  },
+  "NO_REPAIR": {
+   "delta": -0.2465277777777778
+  },
+  "ORACLE": {
+   "delta": -0.19270833333333331
+  },
+  "RANDOM": {
+   "delta": -0.25000000000000006
+  },
+  "RICH": {
+   "delta": -0.2847222222222223
+  },
+  "SHUFFLED": {
+   "delta": -0.2760416666666667
+  }
+ },
+ "verdict": "NULL: no arm shows a positive late-early gain above SESOI, and RICH is not better than COARSE"
+}

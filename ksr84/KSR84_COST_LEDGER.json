@@ -1,0 +1,35 @@
+{
+ "schema": "cain42.ksr84.cost_ledger.v1",
+ "api_calls": 0,
+ "api_usd": 0.0,
+ "authorized_usd": 5.0,
+ "wall_seconds_total": 2909.406293153763,
+ "compute_units_total": 198291223425.0,
+ "per_arm": {
+  "COARSE": {
+   "units": 3507631712.0833335,
+   "held": 0.5208333333333333
+  },
+  "NO_REPAIR": {
+   "units": 835964191.6666666,
+   "held": 0.5020833333333333
+  },
+  "ORACLE": {
+   "units": 5615455132.75,
+   "held": 0.49583333333333335
+  },
+  "RANDOM": {
+   "units": 3259942424.5,
+   "held": 0.5166666666666667
+  },
+  "RICH": {
+   "units": 3581186932.5833335,
+   "held": 0.5138888888888888
+  },
+  "SHUFFLED": {
+   "units": 3467724980.3333335,
+   "held": 0.49374999999999997
+  }
+ },
+ "failed_attempts_included": true
+}

@@ -1,0 +1,50 @@
+{
+ "merkle_root": "e336fd597d9ca709339c30d4ab2f8a84a66bdce98fb9d0d6c4064f2a3d8e85ac",
+ "files_in_manifest": 19,
+ "verifier_rc": 0,
+ "verifier": "19/19 checks passed",
+ "tamper": [
+  {
+   "case": "raw_held_edit",
+   "file": "confirm/confirm.jsonl",
+   "rejected": true,
+   "detail": "17/19 checks passed"
+  },
+  {
+   "case": "statistics_edit",
+   "file": "KSR84_STATISTICS.json",
+   "rejected": true,
+   "detail": "17/19 checks passed"
+  },
+  {
+   "case": "prereg_edit",
+   "file": "KSR84_PREREGISTRATION.json",
+   "rejected": true,
+   "detail": "17/19 checks passed"
+  },
+  {
+   "case": "verdict_edit",
+   "file": "KSR84_FINAL_REPORT.json",
+   "rejected": true,
+   "detail": "17/19 checks passed"
+  },
+  {
+   "case": "recompute_edit",
+   "file": "KSR84_KSR81R_RECOMPUTE.json",
+   "rejected": true,
+   "detail": "17/19 checks passed"
+  },
+  {
+   "case": "rehashed_manifest",
+   "file": "KSR84_STATISTICS.json",
+   "rejected": true,
+   "detail": "18/19 checks passed"
+  },
+  {
+   "case": "rehashed_raw_edit",
+   "file": "confirm/confirm.jsonl",
+   "rejected": true,
+   "detail": "18/19 checks passed"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ok": true,
+ "n_checks": 19,
+ "n_passed": 19,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "19 files; bad=[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": "root"
+  },
+  {
+   "check": "prereg_sha256",
+   "ok": true,
+   "detail": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a"
+  },
+  {
+   "check": "raw_covers_every_arm_and_seed",
+   "ok": true,
+   "detail": "64 lineages; expected 64"
+  },
+  {
+   "check": "n_seeds_recomputes",
+   "ok": true,
+   "detail": "stats=12 prereg=12 raw=12"
+  },
+  {
+   "check": "every_lineage_has_all_generations",
+   "ok": true,
+   "detail": "gens=5"
+  },
+  {
+   "check": "diagnostic_contrasts_recompute_from_raw",
+   "ok": true,
+   "detail": "5/5"
+  },
+  {
+   "check": "holm_recomputes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "pass_rule_recomputes",
+   "ok": true,
+   "detail": "diff >= SESOI and Holm < alpha"
+  },
+  {
+   "check": "ksr81r_14_contrasts_reproduced",
+   "ok": true,
+   "detail": "seeds=40, mismatches=[]"
+  },
+  {
+   "check": "human_baseline_beats_full",
+   "ok": true,
+   "detail": "FULL-HUMAN=-0.041 p=1.4e-03"
+  },
+  {
+   "check": "diagnostic_verdict_follows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "meta_verdict_follows",
+   "ok": true,
+   "detail": "human baseline wins; KSR-83 headroom 0.0069"
+  },
+  {
+   "check": "external_gates_pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "overall_not_upgraded",
+   "ok": true,
+   "detail": "PARTIAL"
+  },
+  {
+   "check": "cost_units_recompute",
+   "ok": true,
+   "detail": "1.983e+11"
+  },
+  {
+   "check": "no_api_spend",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

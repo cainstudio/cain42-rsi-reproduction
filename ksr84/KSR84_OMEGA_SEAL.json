@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.ksr84.omega_seal_record.v1",
+ "seal_label": "OMEGA-000002017",
+ "verdict": "ALLOWED (integrity only)",
+ "sealed_at": "2026-12-06T13:16:02.883550+00:00",
+ "bundle": "artifacts/ksr84",
+ "bundle_merkle_root": "e336fd597d9ca709339c30d4ab2f8a84a66bdce98fb9d0d6c4064f2a3d8e85ac",
+ "artifact_merkle_root": "e336fd597d9ca709339c30d4ab2f8a84a66bdce98fb9d0d6c4064f2a3d8e85ac",
+ "prereg_sha256": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a",
+ "manifest_files": 19,
+ "verifier": "verify_ksr84_offline.py: 19/19 checks passed",
+ "tamper": "7/7 rejected",
+ "means": "Integrity of the record at sealing time. Not external review, not scientific truth."
+}

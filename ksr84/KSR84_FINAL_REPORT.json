@@ -1,0 +1,584 @@
+{
+ "schema": "cain42.ksr84.final_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "overall": "PARTIAL",
+ "breakthrough": "NOT_ESTABLISHED",
+ "external_novelty": "PENDING",
+ "external_reproduction": "PENDING",
+ "prereg_sha256": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a",
+ "seeds": [
+  9200,
+  9201,
+  9202,
+  9203,
+  9204,
+  9205,
+  9206,
+  9207,
+  9208,
+  9209,
+  9210,
+  9211
+ ],
+ "arms": [
+  "COARSE",
+  "NO_REPAIR",
+  "ORACLE",
+  "RANDOM",
+  "RICH",
+  "SHUFFLED"
+ ],
+ "n_lineages": 64,
+ "verdicts": {
+  "1_autonomous_primitive_invention": {
+   "verdict": "PASS",
+   "evidence": "KSR-83: 16/16 seeds admitted an exactly certified out-of-closure primitive; KSR-84 admission pipeline unchanged"
+  },
+  "2_genuine_new_capability": {
+   "verdict": "PASS",
+   "evidence": "KSR-83 FULL 0.441 vs no-inheritance 0.043 (+0.398, p=3.2e-08)"
+  },
+  "3_failure_directed_discovery": {
+   "verdict": "NULL",
+   "evidence": "repair rate 0.717 at task level, but held-out 0.514 vs no-repair 0.502 (++0.012, p=0.62)"
+  },
+  "4_diagnostic_observability": {
+   "verdict": "FAIL",
+   "evidence": "RICH - COARSE = -0.007 (p=0.66); ORACLE ceiling 0.496"
+  },
+  "5_research_efficiency": {
+   "verdict": "FAIL",
+   "evidence": "repair arms spend ~2-3x the units of no-repair for no held-out gain"
+  },
+  "6_second_order_meta_improvement": {
+   "verdict": "FAIL",
+   "evidence": "KSR-81R human policy 0.767 vs FULL 0.726 (p=1.4e-03) at 4.1x lower cost; KSR-83 headroom 0.0069"
+  },
+  "7_knowledge_inheritance": {
+   "verdict": "PASS",
+   "evidence": "KSR-83 object inheritance +0.398; strategy inheritance untestable (no headroom)"
+  },
+  "8_cross_domain_transfer": {
+   "verdict": "FAIL",
+   "evidence": "KSR-83 S3 far transfer -0.047; KSR-84 transfer reported, no positive arm"
+  },
+  "9_generational_improvement": {
+   "verdict": "NULL",
+   "evidence": "no arm improves late over early above SESOI"
+  },
+  "10_generational_compounding": {
+   "verdict": "FAIL",
+   "evidence": "no positive compounding in either substrate"
+  },
+  "11_reliability": {
+   "verdict": "PASS",
+   "evidence": "64 lineages completed; no seed or arm dropped after freeze"
+  },
+  "12_independent_novelty_validation": {
+   "verdict": "PENDING",
+   "evidence": "no blinded external judge"
+  },
+  "13_independent_reproduction": {
+   "verdict": "PENDING",
+   "evidence": "KSR-81R record-level recomputation and KSR-84 offline verifier only"
+  }
+ },
+ "statistics": {
+  "schema": "cain42.ksr84.statistics.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "seeds": [
+   9200,
+   9201,
+   9202,
+   9203,
+   9204,
+   9205,
+   9206,
+   9207,
+   9208,
+   9209,
+   9210,
+   9211
+  ],
+  "n_seeds": 12,
+  "arms": [
+   "COARSE",
+   "NO_REPAIR",
+   "ORACLE",
+   "RANDOM",
+   "RICH",
+   "SHUFFLED"
+  ],
+  "summary": {
+   "COARSE": {
+    "held": 0.5208333333333333,
+    "late": 0.3923611111111111,
+    "early": 0.6840277777777778,
+    "repair_rate": 0.7140012440456039,
+    "repairs": 43.916666666666664,
+    "transfer_far": 0.671875,
+    "units": 3507631712.0833335
+   },
+   "NO_REPAIR": {
+    "held": 0.5020833333333333,
+    "late": 0.390625,
+    "early": 0.6371527777777778,
+    "repair_rate": 0.0,
+    "repairs": 0.0,
+    "transfer_far": 0.671875,
+    "units": 835964191.6666666
+   },
+   "ORACLE": {
+    "held": 0.49583333333333335,
+    "late": 0.4270833333333333,
+    "early": 0.6197916666666666,
+    "repair_rate": 0.6355816015174006,
+    "repairs": 46.5,
+    "transfer_far": 0.6875,
+    "units": 5615455132.75
+   },
+   "RANDOM": {
+    "held": 0.5166666666666667,
+    "late": 0.4114583333333333,
+    "early": 0.6614583333333334,
+    "repair_rate": 0.7252638152795954,
+    "repairs": 43.75,
+    "transfer_far": 0.671875,
+    "units": 3259942424.5
+   },
+   "RICH": {
+    "held": 0.5138888888888888,
+    "late": 0.38888888888888884,
+    "early": 0.6736111111111112,
+    "repair_rate": 0.7173470694787825,
+    "repairs": 44.0,
+    "transfer_far": 0.671875,
+    "units": 3581186932.5833335
+   },
+   "SHUFFLED": {
+    "held": 0.49374999999999997,
+    "late": 0.3697916666666667,
+    "early": 0.6458333333333334,
+    "repair_rate": 0.6992609585556874,
+    "repairs": 44.166666666666664,
+    "transfer_far": 0.671875,
+    "units": 3467724980.3333335
+   }
+  },
+  "primary": [
+   {
+    "n": 12,
+    "mean_a": 0.5138888888888888,
+    "mean_b": 0.5020833333333333,
+    "diff": 0.011805555555555522,
+    "ci": [
+     -0.039601275193095496,
+     0.06321238630420654
+    ],
+    "t": 0.5054552518800618,
+    "p": 0.6232133883909923,
+    "name": "D1_rich_vs_no_repair",
+    "a": "RICH",
+    "b": "NO_REPAIR",
+    "metric": "held",
+    "p_holm": 1.0,
+    "pass": false
+   },
+   {
+    "n": 12,
+    "mean_a": 0.5138888888888888,
+    "mean_b": 0.5166666666666667,
+    "diff": -0.0027777777777777866,
+    "ci": [
+     -0.0334302733841405,
+     0.027874717828584927
+    ],
+    "t": -0.19945676676492707,
+    "p": 0.8455446160692602,
+    "name": "D2_rich_vs_random_repair",
+    "a": "RICH",
+    "b": "RANDOM",
+    "metric": "held",
+    "p_holm": 1.0,
+    "pass": false
+   },
+   {
+    "n": 12,
+    "mean_a": 0.5138888888888888,
+    "mean_b": 0.49374999999999997,
+    "diff": 0.02013888888888887,
+    "ci": [
+     -0.017872042837246107,
+     0.05814982061502384
+    ],
+    "t": 1.1661223119848498,
+    "p": 0.2682261560822961,
+    "name": "D3_rich_vs_shuffled_evidence",
+    "a": "RICH",
+    "b": "SHUFFLED",
+    "metric": "held",
+    "p_holm": 1.0,
+    "pass": false
+   },
+   {
+    "n": 12,
+    "mean_a": 0.5138888888888888,
+    "mean_b": 0.5208333333333333,
+    "diff": -0.006944444444444443,
+    "ci": [
+     -0.04117156846143124,
+     0.027282679572542354
+    ],
+    "t": -0.4465645188218953,
+    "p": 0.6638532325422088,
+    "name": "D4_rich_vs_coarse_held",
+    "a": "RICH",
+    "b": "COARSE",
+    "metric": "held",
+    "p_holm": 1.0,
+    "pass": false
+   },
+   {
+    "n": 12,
+    "mean_a": 0.7173470694787825,
+    "mean_b": 0.7140012440456039,
+    "diff": 0.0033458254331785267,
+    "ci": [
+     -0.02174026383730075,
+     0.028431914703657805
+    ],
+    "t": 0.29355361241375444,
+    "p": 0.7745634714914972,
+    "name": "D5_rich_vs_coarse_repair_rate",
+    "a": "RICH",
+    "b": "COARSE",
+    "metric": "repair_rate",
+    "p_holm": 1.0,
+    "pass": false
+   }
+  ],
+  "repair_by_reason_rich": {
+   "admitted": {
+    "n": 331,
+    "solved": 311,
+    "rate": 0.9395770392749244
+   },
+   "duplicate": {
+    "n": 36,
+    "solved": 35,
+    "rate": 0.9722222222222222
+   },
+   "holdback_fail": {
+    "n": 12,
+    "solved": 2,
+    "rate": 0.16666666666666666
+   },
+   "inside_frozen_closure": {
+    "n": 33,
+    "solved": 29,
+    "rate": 0.8787878787878788
+   },
+   "no_consistent_decomposition": {
+    "n": 116,
+    "solved": 0,
+    "rate": 0.0
+   }
+  }
+ },
+ "ksr81r_recompute": {
+  "schema": "cain42.ksr84.ksr81r_recompute.v1",
+  "seeds": 40,
+  "primary": {
+   "P1_meta_vs_frozen_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.53,
+    "diff": 0.19583333333333333,
+    "ci": [
+     0.164711860195758,
+     0.22695480647090865
+    ],
+    "p": 1.8257174634602386e-15,
+    "sd": 0.09731070454669014,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "FROZEN_META",
+    "metric": "final_all_solve_rate"
+   },
+   "P2_meta_vs_frozen_inventor": {
+    "n": 40,
+    "a_mean": 0.8625,
+    "b_mean": 0.3875,
+    "diff": 0.475,
+    "ci": [
+     0.42860684700296525,
+     0.5213931529970347
+    ],
+    "p": 1.201308042341156e-22,
+    "sd": 0.14506223353653133,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "FROZEN_META",
+    "metric": "inventor_only_solve_rate"
+   },
+   "P3_meta_vs_frozen_transfer": {
+    "n": 40,
+    "a_mean": 0.5925,
+    "b_mean": 0.2975,
+    "diff": 0.295,
+    "ci": [
+     0.2498002581363642,
+     0.3401997418636358
+    ],
+    "p": 5.709913249599083e-16,
+    "sd": 0.1413306724471336,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "FROZEN_META",
+    "metric": "transfer_dynamic_rate"
+   },
+   "P4_meta_vs_first_order_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.5066666666666667,
+    "diff": 0.21916666666666668,
+    "ci": [
+     0.18563825262382827,
+     0.2526950807095051
+    ],
+    "p": 5.432283194912814e-16,
+    "sd": 0.10483673373746791,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "FIRST_ORDER_ONLY",
+    "metric": "final_all_solve_rate"
+   },
+   "P5_meta_vs_reset_meta_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.5,
+    "diff": 0.22583333333333333,
+    "ci": [
+     0.1923397020674577,
+     0.25932696459920895
+    ],
+    "p": 1.9998696774455556e-16,
+    "sd": 0.1047279748584337,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "RESET_META",
+    "metric": "final_all_solve_rate"
+   },
+   "P6_meta_vs_random_meta_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.6016666666666667,
+    "diff": 0.12416666666666669,
+    "ci": [
+     0.08803625914623658,
+     0.1602970741870968
+    ],
+    "p": 2.5004343240864175e-08,
+    "sd": 0.1129726538274662,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "RANDOM_META_CHANGE",
+    "metric": "final_all_solve_rate"
+   },
+   "P7_full_vs_compute_matched_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.3875,
+    "diff": 0.3383333333333333,
+    "ci": [
+     0.30058091277059706,
+     0.3760857538960696
+    ],
+    "p": 1.3421968201662003e-20,
+    "sd": 0.11804436849961518,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "COMPUTE_MATCHED_NONRECURSIVE",
+    "metric": "final_all_solve_rate"
+   },
+   "P8_full_vs_larger_budget_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.4741666666666667,
+    "diff": 0.25166666666666665,
+    "ci": [
+     0.21848223248886628,
+     0.284851100844467
+    ],
+    "p": 4.122995679137984e-18,
+    "sd": 0.10376117658537691,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "LARGER_BUDGET_NONRECURSIVE",
+    "metric": "final_all_solve_rate"
+   },
+   "P9_diag_vs_no_diag_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.6508333333333334,
+    "diff": 0.07500000000000001,
+    "ci": [
+     0.03433423899648915,
+     0.11566576100351086
+    ],
+    "p": 0.0006074099772670512,
+    "sd": 0.12715380909784485,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "NO_FAILURE_DIAGNOSIS",
+    "metric": "final_all_solve_rate"
+   },
+   "P10_diag_vs_rand_diag_all": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.6533333333333333,
+    "diff": 0.07250000000000002,
+    "ci": [
+     0.038539806995579205,
+     0.10646019300442083
+    ],
+    "p": 0.0001045834324802109,
+    "sd": 0.10618682133692971,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "RANDOM_DIAGNOSIS",
+    "metric": "final_all_solve_rate"
+   },
+   "P11_transfer_full_vs_obj_only": {
+    "n": 40,
+    "a_mean": 0.5925,
+    "b_mean": 0.3075,
+    "diff": 0.285,
+    "ci": [
+     0.24121494352582112,
+     0.3287850564741788
+    ],
+    "p": 6.223098128671737e-16,
+    "sd": 0.1369072304284538,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "OBJECT_KNOWLEDGE_ONLY",
+    "metric": "transfer_dynamic_rate"
+   },
+   "P12_transfer_strat_only_vs_frozen": {
+    "n": 40,
+    "a_mean": 0.585,
+    "b_mean": 0.2975,
+    "diff": 0.2875,
+    "ci": [
+     0.24045926285823233,
+     0.33454073714176763
+    ],
+    "p": 4.566113683364788e-15,
+    "sd": 0.147087101353638,
+    "sesoi": 0.05,
+    "a": "STRATEGY_KNOWLEDGE_ONLY",
+    "b": "FROZEN_META",
+    "metric": "transfer_dynamic_rate"
+   },
+   "P13_compounding_vs_nonrec": {
+    "n": 40,
+    "a_mean": 0.43194444444444446,
+    "b_mean": 0.051388888888888894,
+    "diff": 0.38055555555555554,
+    "ci": [
+     0.3263420057448022,
+     0.43476910536630886
+    ],
+    "p": 5.3786862812448285e-17,
+    "sd": 0.16951507098460258,
+    "sesoi": 0.05,
+    "a": "FULL_RECURSIVE_META",
+    "b": "COMPUTE_MATCHED_NONRECURSIVE",
+    "metric": "compounding_delta"
+   },
+   "P14_efficiency_ops_per_inv_vs_frozen": {
+    "n": 40,
+    "a_mean": 829.685736901987,
+    "b_mean": 493.7695602184408,
+    "diff": 335.9161766835461,
+    "ci": [
+     263.14125916248946,
+     408.69109420460273
+    ],
+    "p": 1.724021292009533e-11,
+    "sd": 227.55280465020516,
+    "sesoi": 100.0,
+    "a": "FROZEN_META",
+    "b": "FULL_RECURSIVE_META",
+    "metric": "ops_per_invention"
+   }
+  },
+  "mismatches": [],
+  "human_baseline": {
+   "final_all_solve_rate": {
+    "n": 40,
+    "a_mean": 0.7258333333333333,
+    "b_mean": 0.7666666666666667,
+    "diff": -0.04083333333333335,
+    "ci": [
+     -0.06491270929953244,
+     -0.01675395736713427
+    ],
+    "p": 0.0014397052499966236,
+    "sd": 0.07529145647949324
+   },
+   "inventor_only_solve_rate": {
+    "n": 40,
+    "a_mean": 0.8625,
+    "b_mean": 0.9819444444444444,
+    "diff": -0.11944444444444444,
+    "ci": [
+     -0.16038792606733873,
+     -0.07850096282155014
+    ],
+    "p": 7.113004992088903e-07,
+    "sd": 0.1280221866653166
+   },
+   "transfer_dynamic_rate": {
+    "n": 40,
+    "a_mean": 0.5925,
+    "b_mean": 0.63,
+    "diff": -0.0375,
+    "ci": [
+     -0.07274859714295323,
+     -0.0022514028570467665
+    ],
+    "p": 0.03765624380314529,
+    "sd": 0.11021540680610807
+   },
+   "ops_per_invention": {
+    "n": 40,
+    "a_mean": 493.7695602184408,
+    "b_mean": 249.56343859799657,
+    "diff": 244.20612162044426,
+    "ci": [
+     200.01395088169372,
+     288.39829235919484
+    ],
+    "p": 9.978619047451173e-14,
+    "sd": 138.1801963880455
+   },
+   "eval_ops_total": {
+    "n": 40,
+    "a_mean": 26714.6,
+    "b_mean": 6560.075,
+    "diff": 20154.525,
+    "ci": [
+     19182.771026416984,
+     21126.27897358302
+    ],
+    "p": 4.583576632519767e-34,
+    "sd": 3038.482895632503
+   }
+  }
+ },
+ "generated_at": "2026-12-06T13:14:44.315174+00:00"
+}
