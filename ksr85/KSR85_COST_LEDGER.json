@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.ksr85.cost_ledger.v1",
+ "api_calls": 0,
+ "api_usd": 0.0,
+ "authorized_usd": 5.0,
+ "wall_seconds_total": 6424.332769393921,
+ "compute_units_total": 108955057763.0,
+ "per_arm": {
+  "HUMAN": {
+   "units": 2357727899.0,
+   "held": 0.525
+  },
+  "NO_SYNTH": {
+   "units": 1386684025.5833333,
+   "held": 0.5104166666666666
+  },
+  "RANDOM_SYNTH": {
+   "units": 1502770587.9166667,
+   "held": 0.513888888888889
+  },
+  "SHUFFLED": {
+   "units": 1878757449.4166667,
+   "held": 0.5118055555555556
+  },
+  "SYNTH": {
+   "units": 1953648185.0,
+   "held": 0.5243055555555556
+  }
+ },
+ "failed_attempts_included": true
+}

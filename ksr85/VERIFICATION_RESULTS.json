@@ -1,0 +1,97 @@
+{
+ "ok": true,
+ "n_checks": 18,
+ "n_passed": 18,
+ "checks": [
+  {
+   "check": "manifest_hashes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no_unlisted_files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "merkle_root",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "prereg_sha256",
+   "ok": true,
+   "detail": "10eea4ce3a97d6da9dbe58477bdaedd2f8b930aac8d16ba9d539bf9b69950006"
+  },
+  {
+   "check": "raw_covers_every_arm_and_seed",
+   "ok": true,
+   "detail": "60 lineages"
+  },
+  {
+   "check": "generations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "n_seeds_recomputes",
+   "ok": true,
+   "detail": "stats=12 prereg=12 raw=12"
+  },
+  {
+   "check": "contrasts_recompute",
+   "ok": true,
+   "detail": "4/4"
+  },
+  {
+   "check": "holm_recomputes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "pass_rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "s5_ratio_recomputes",
+   "ok": true,
+   "detail": "0.827"
+  },
+  {
+   "check": "failure_directed_verdict_follows",
+   "ok": true,
+   "detail": "PARTIAL"
+  },
+  {
+   "check": "efficiency_verdict_follows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "external_pending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "overall_not_upgraded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cost_recomputes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "no_api_spend",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "status_line",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

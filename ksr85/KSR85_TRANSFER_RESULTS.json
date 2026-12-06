@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.ksr85.transfer_results.v1",
+ "arms": {
+  "HUMAN": 0.703125,
+  "NO_SYNTH": 0.703125,
+  "RANDOM_SYNTH": 0.703125,
+  "SHUFFLED": 0.703125,
+  "SYNTH": 0.703125
+ },
+ "note": "S3 far transfer, empty object library"
+}

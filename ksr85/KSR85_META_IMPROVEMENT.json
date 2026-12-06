@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.ksr85.meta_improvement.v1",
+ "ksr83_headroom": 0.0069,
+ "ksr81r_human": {
+  "full": 0.726,
+  "human": 0.767,
+  "ops_full": 26715,
+  "ops_human": 6560
+ },
+ "ksr84_observability": -0.007,
+ "ksr85_synthesis": {
+  "S1_synth_vs_no_synth": 0.0138888888888889,
+  "S2_synth_vs_random_synth": 0.01041666666666668,
+  "S3_synth_vs_human": -0.0006944444444444328,
+  "S4_zero_class_repair_vs_no_synth": 0.13346560846560845
+ },
+ "verdict": "FAIL: no configuration of the learned policy beats the strongest fixed human rule",
+ "note": "KSR-85 changes the action space instead of the policy; that is the only axis with measured effect."
+}

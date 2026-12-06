@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.ksr85.lineage_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "chain": {
+  "KSR-81R": "14/14 reproduce from raw; human baseline beats FULL; memory ablations null",
+  "KSR-81R-replay": "engine replay 8/40 seeds: 15/16 arms bit-identical; SHUFFLED arm hash-seed dependent",
+  "KSR-83": "16x10: invention + inheritance PASS; meta/efficiency/transfer/compounding FAIL",
+  "KSR-84": "diagnostic observability NULL; 0/116 zero-class repaired; ORACLE ceiling equal",
+  "KSR-85": "synthesis repairs part of that class and retains terms; see verdicts"
+ },
+ "largest_bottleneck": "the action/term space, not the observation and not the selection policy"
+}

@@ -1,0 +1,72 @@
+{
+ "alpha": 0.05,
+ "api_budget": {
+  "authorized_usd": 5.0,
+  "planned_calls": 0
+ },
+ "design": {
+  "arm_semantics": {
+   "HUMAN": "hand-written rule: expand the basis on every failed task, retain terms",
+   "NO_SYNTH": "KSR-84 repair, no synthesis",
+   "RANDOM_SYNTH": "same budget, random binary tables as constructors",
+   "SHUFFLED": "expanded basis, labels rotated to destroy the evidence",
+   "SYNTH": "synthesize expanded basis only on the no_consistent_decomposition class, retain terms"
+  },
+  "arms": [
+   "NO_SYNTH",
+   "SYNTH",
+   "HUMAN",
+   "RANDOM_SYNTH",
+   "SHUFFLED"
+  ],
+  "generations": 5,
+  "heldout_tasks_per_domain_gen": 8,
+  "obs_test": 0.35,
+  "obs_train": 0.5,
+  "salt": "ksr85-synthesis",
+  "same_tasks_across_arms": true,
+  "seeds": [
+   9400,
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410,
+   9411
+  ],
+  "train_tasks_per_domain_gen": 4,
+  "transfer_domains": [
+   "Z7",
+   "LAT7",
+   "S3"
+  ],
+  "transfer_generations": 2
+ },
+ "engine_sha256": {
+  "cain/ksr82/algebra.py": "918e83b44fcabeb1aafa08a56a9a2fb5e1ce30f210138c9ac010031077004001",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2",
+  "cain/ksr85/synthesis.py": "5bca48931c24d793ed1047d0ccd7639d7eaf46a8940858275fa732696650e31c",
+  "scripts/evolution_ksr85_run.py": "8af6b9b580a8ac9143535b235b5843e4ccf12687b05156948e60272c6863ad7c"
+ },
+ "family": "Holm over S1-S4; S5 is a ratio rule (<=1.0)",
+ "frozen_at": "2026-12-06T13:47:05.407083+00:00",
+ "frozen_before_run": true,
+ "hypotheses": {
+  "S1": "SYNTH > NO_SYNTH on mean held-out success",
+  "S2": "SYNTH > RANDOM_SYNTH on mean held-out success",
+  "S3": "SYNTH vs HUMAN on mean held-out success (two-sided superiority, reported whichever way it goes)",
+  "S4": "SYNTH repairs the zero-class at a higher rate than NO_SYNTH",
+  "S5": "SYNTH spends fewer compute units per repaired failure than HUMAN"
+ },
+ "mechanism": "on no_consistent_decomposition, compose available binary operators with projections and depth-1 terms to form an expanded basis; deconvolve, complete, admit exactly, and RETAIN the winning terms in an inherited term library used by the solver",
+ "research_question": "can the system synthesize a new decomposition operator that repairs the failure class which all eight KSR-84 actions repaired 0/116 times, and does retaining the synthesized terms improve held-out capability more than a fixed human fallback?",
+ "schema": "cain42.ksr85.preregistration.v1",
+ "sesoi": 0.05,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "stopping_rule": "12 seeds x 5 arms to completion; no seed or arm dropped after freeze"
+}

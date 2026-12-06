@@ -1,0 +1,158 @@
+{
+ "schema": "cain42.ksr85.diagnostic_results.v1",
+ "question": "can the system synthesize a decomposition operator for the class that 8 fixed actions repaired 0/116 times?",
+ "summary": {
+  "HUMAN": {
+   "held": 0.525,
+   "late": 0.390625,
+   "early": 0.703125,
+   "zero_rate": 0.16144179894179894,
+   "zero_attempts": 8.25,
+   "zero_solved": 1.25,
+   "units": 2357727899.0,
+   "transfer_far": 0.703125
+  },
+  "NO_SYNTH": {
+   "held": 0.5104166666666666,
+   "late": 0.3767361111111111,
+   "early": 0.6944444444444445,
+   "zero_rate": 0.0,
+   "zero_attempts": 8.416666666666666,
+   "zero_solved": 0.0,
+   "units": 1386684025.5833333,
+   "transfer_far": 0.703125
+  },
+  "RANDOM_SYNTH": {
+   "held": 0.513888888888889,
+   "late": 0.3802083333333333,
+   "early": 0.6996527777777778,
+   "zero_rate": 0.0,
+   "zero_attempts": 8.333333333333334,
+   "zero_solved": 0.0,
+   "units": 1502770587.9166667,
+   "transfer_far": 0.703125
+  },
+  "SHUFFLED": {
+   "held": 0.5118055555555556,
+   "late": 0.3802083333333333,
+   "early": 0.6944444444444445,
+   "zero_rate": 0.0,
+   "zero_attempts": 8.416666666666666,
+   "zero_solved": 0.0,
+   "units": 1878757449.4166667,
+   "transfer_far": 0.703125
+  },
+  "SYNTH": {
+   "held": 0.5243055555555556,
+   "late": 0.39236111111111116,
+   "early": 0.703125,
+   "zero_rate": 0.13346560846560845,
+   "zero_attempts": 8.25,
+   "zero_solved": 1.0833333333333333,
+   "units": 1953648185.0,
+   "transfer_far": 0.703125
+  }
+ },
+ "contrasts": [
+  {
+   "n": 12,
+   "mean_a": 0.5243055555555556,
+   "mean_b": 0.5104166666666666,
+   "diff": 0.0138888888888889,
+   "ci": [
+    -0.0006260133725417161,
+    0.02840379115031952
+   ],
+   "t": 2.106058847935581,
+   "p": 0.05897821571600457,
+   "name": "S1_synth_vs_no_synth",
+   "a": "SYNTH",
+   "b": "NO_SYNTH",
+   "metric": "held",
+   "p_holm": 0.11795643143200914,
+   "pass": false
+  },
+  {
+   "n": 12,
+   "mean_a": 0.5243055555555556,
+   "mean_b": 0.513888888888889,
+   "diff": 0.01041666666666668,
+   "ci": [
+    0.0013507074256560794,
+    0.01948262590767728
+   ],
+   "t": 2.528902694294365,
+   "p": 0.02802807458682512,
+   "name": "S2_synth_vs_random_synth",
+   "a": "SYNTH",
+   "b": "RANDOM_SYNTH",
+   "metric": "held",
+   "p_holm": 0.08408422376047536,
+   "pass": false
+  },
+  {
+   "n": 12,
+   "mean_a": 0.5243055555555556,
+   "mean_b": 0.525,
+   "diff": -0.0006944444444444328,
+   "ci": [
+    -0.015748048517781943,
+    0.014359159628893076
+   ],
+   "t": -0.10153461651336007,
+   "p": 0.9209532315967397,
+   "name": "S3_synth_vs_human",
+   "a": "SYNTH",
+   "b": "HUMAN",
+   "metric": "held",
+   "p_holm": 0.9209532315967397,
+   "pass": false
+  },
+  {
+   "n": 12,
+   "mean_a": 0.13346560846560845,
+   "mean_b": 0.0,
+   "diff": 0.13346560846560845,
+   "ci": [
+    0.08020847886235535,
+    0.18672273806886155
+   ],
+   "t": 5.5158027817830755,
+   "p": 0.00018185989201150674,
+   "name": "S4_zero_class_repair_vs_no_synth",
+   "a": "SYNTH",
+   "b": "NO_SYNTH",
+   "metric": "zero_rate",
+   "p_holm": 0.000727439568046027,
+   "pass": true
+  }
+ ],
+ "zero_class_repair": {
+  "HUMAN": {
+   "solved": 1.25,
+   "attempts": 8.25,
+   "rate": 0.16144179894179894
+  },
+  "NO_SYNTH": {
+   "solved": 0.0,
+   "attempts": 8.416666666666666,
+   "rate": 0.0
+  },
+  "RANDOM_SYNTH": {
+   "solved": 0.0,
+   "attempts": 8.333333333333334,
+   "rate": 0.0
+  },
+  "SHUFFLED": {
+   "solved": 0.0,
+   "attempts": 8.416666666666666,
+   "rate": 0.0
+  },
+  "SYNTH": {
+   "solved": 1.0833333333333333,
+   "attempts": 8.25,
+   "rate": 0.13346560846560845
+  }
+ },
+ "mechanism": "on no_consistent_decomposition, compose available binary operators with projections and depth-1 terms to form an expanded basis; deconvolve, complete, admit exactly, and RETAIN the winning terms in an inherited term library used by the solver"
+}
