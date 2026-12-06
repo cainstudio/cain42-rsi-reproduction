@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.ksr83.omega_seal_record.v1",
+ "seal_label": "OMEGA-000002016",
+ "verdict": "ALLOWED (integrity only)",
+ "sealed_at": "2026-12-06T12:42:48.655121+00:00",
+ "bundle": "artifacts/ksr83",
+ "bundle_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+ "artifact_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+ "prereg_sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
+ "manifest_files": 24,
+ "scope": "manifest covers evidence + code; portal-data/ (derived view) is excluded",
+ "verifier": "verify_ksr83_offline.py (record-level, stdlib): 22/22",
+ "tamper": "7/7 rejected (incl. 2 re-hashed-manifest attacks)",
+ "means": "Integrity of the record at sealing time. Not external review, not scientific truth, engine not re-executed by the verifier."
+}
