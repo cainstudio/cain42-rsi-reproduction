@@ -13,3 +13,7 @@ Student-t implementation), Holm correction, the pass rule, the invention rate, t
 logic, and that external gates remain PENDING.
 
 It does **not** re-execute the engine, so it cannot re-derive a primitive's behaviour. See `CLEAN_ROOM.md`.
+
+## CAIN-42 RSI Research Program
+
+FIRME AI Corporation studies governed search improvement, composition, resource use and generalization in CAIN-42. Read the [public RSI index](https://github.com/cainstudio/cain42-rsi), [D016–D021 evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/research/d016-d021), [benchmark specification](https://github.com/cainstudio/cain42-synth-playground/blob/main/D016-D021-BENCHMARKS.md), and [2027 roadmap](https://github.com/cainstudio/cain-42-public-evidence/blob/main/research/d016-d021/RSI_RESEARCH_ROADMAP_2027.md). AGI is not established; RSI is experimental. These studies did not establish second-order RSI, matched-budget superiority, or fresh-family generalization. For related governance work, see [ClawX](https://github.com/cainstudio/clawx) and [PROOFLOOP](https://github.com/cainstudio/cain-42-proofloop).
